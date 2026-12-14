@@ -65,6 +65,14 @@
   .wrap{max-width:var(--maxw);margin:0 auto;padding:38px 22px 56px;position:relative}
 
   /* ---- reveal animation ---- */
+.tool{display:flex;align-items:center;gap:14px;margin:26px 0 0;padding:18px 18px;border:1px solid rgba(201,163,90,.55);
+    border-radius:var(--radius);background:linear-gradient(180deg,rgba(201,163,90,.16),rgba(201,163,90,.05));color:var(--cream);text-decoration:none;transition:background .2s}
+  .tool:hover{background:rgba(201,163,90,.2)}
+  .tool-k{display:block;font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:5px}
+  .tool b{display:block;font-family:"Fraunces";font-size:20px;font-weight:600;line-height:1.25}
+  .tool small{display:block;font-size:13.5px;color:var(--muted);margin-top:4px;line-height:1.4}
+  .tool-go{flex:0 0 auto;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:18px;color:#1a1408;
+    background:linear-gradient(180deg,var(--gold-bright),var(--gold))}
   .shop{margin:16px 0 0;border:1px solid rgba(201,163,90,.45);border-radius:var(--radius);
     background:linear-gradient(180deg,rgba(201,163,90,.10),rgba(201,163,90,.03));padding:16px 8px 8px}
   .shop-k{margin:0 14px 8px;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600}
@@ -206,6 +214,13 @@
     <h1>Les méthodes de ceux qui <em>recrutent</em>, mises à ton service.</h1>
     <p class="lede">Chaque semaine, un recruteur en activité partage ses best practices&nbsp;: CV, entretien, négociation. Sans jargon, juste ce qui marche.</p>
   </section>
+
+  <!-- OUTIL GRATUIT, premier lien de la bio (roadmap 10/12) -->
+  <a class="tool rise d3" href="/verif-cv/">
+    <span><span class="tool-k">Gratuit · 30 secondes</span><b>Vérifie ton CV comme un logiciel de recrutement</b>
+      <small>Dépose ton PDF, vois ce que la machine lit vraiment. Ton CV ne quitte pas ton appareil.</small></span>
+    <span class="tool-go" aria-hidden="true">→</span>
+  </a>
 
   <!-- OFFER + FORM -->
   <section class="card rise d3" id="offer">
