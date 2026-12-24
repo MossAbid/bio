@@ -1,0 +1,4 @@
+/* f et j sans boucle dans les titres : Fraunces les termine par une boucle.
+   On prend ces deux lettres dans Source Serif 4 (licence SIL OFL 1.1), le reste demeure en Fraunces. */
+@font-face{font-family:'Titres FJ';font-style:normal;font-weight:200 900;font-display:swap;src:url(/fonts/fj-normal.woff2) format('woff2');unicode-range:U+66,U+6A}
+@font-face{font-family:'Titres FJ';font-style:italic;font-weight:200 900;font-display:swap;src:url(/fonts/fj-italic.woff2) format('woff2');unicode-range:U+66,U+6A}

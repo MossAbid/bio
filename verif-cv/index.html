@@ -6,6 +6,7 @@
 <title>Vérifie ton CV — ce que la machine lit vraiment | Consultant Chronicles</title>
 <meta name="description" content="Dépose ton CV : tu vois exactement le texte qu'un logiciel de recrutement (ATS) en extrait, dans l'ordre où il le lit. Tout se passe dans ton navigateur, aucun fichier n'est envoyé.">
 <link rel="icon" href="../favicon.png?v=2">
+<link rel="stylesheet" href="/fonts/fj.css">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=JetBrains+Mono:wght@400;700&display=swap');
 
@@ -33,7 +34,7 @@ header{padding:38px 0 0}
        letter-spacing:.2em;text-transform:uppercase;color:rgba(201,163,90,.75);text-decoration:none}
 .hero{padding:52px 0 40px;max-width:760px}
 .eyebrow{font-weight:700;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--or)}
-h1{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(34px,5.6vw,60px);
+h1{font-family:'Titres FJ','Fraunces',serif;font-weight:500;font-size:clamp(34px,5.6vw,60px);
    line-height:1.06;letter-spacing:-.02em;margin:18px 0 20px}
 h1 em{font-style:italic;color:var(--or-clair)}
 .lede{font-size:clamp(16px,2vw,19px);color:var(--creme-dim);max-width:620px}
@@ -51,14 +52,14 @@ h1 em{font-style:italic;color:var(--or-clair)}
 .drop:hover,.drop.over{border-color:var(--or);background:rgba(201,163,90,.09)}
 .drop.over{transform:scale(1.008)}
 .drop .ic{font-size:34px;line-height:1;color:var(--or);margin-bottom:14px}
-.drop .t{font-family:'Fraunces',serif;font-size:24px;font-weight:500}
+.drop .t{font-family:'Titres FJ','Fraunces',serif;font-size:24px;font-weight:500}
 .drop .s{color:var(--creme-dim);font-size:14.5px;margin-top:9px}
 .drop input{display:none}
 .err{margin-top:16px;color:var(--ko);font-size:14.5px;display:none}
 
 /* ---------- résultats ---------- */
 #results{display:none;padding-bottom:70px}
-.sec-title{font-family:'Fraunces',serif;font-size:clamp(22px,3vw,30px);font-weight:500;
+.sec-title{font-family:'Titres FJ','Fraunces',serif;font-size:clamp(22px,3vw,30px);font-weight:500;
            margin:46px 0 6px}
 .sec-sub{color:var(--creme-dim);font-size:15px;margin-bottom:22px;max-width:640px}
 
@@ -75,7 +76,7 @@ h1 em{font-style:italic;color:var(--or-clair)}
 
 .score{margin:26px 0 0;padding:22px 24px;border-radius:4px;border:1px solid var(--bord);
        background:var(--noir-soft);display:flex;gap:20px;align-items:center;flex-wrap:wrap}
-.score .big{font-family:'Fraunces',serif;font-size:40px;font-weight:600;line-height:1}
+.score .big{font-family:'Titres FJ','Fraunces',serif;font-size:40px;font-weight:600;line-height:1}
 .score.good .big{color:var(--ok)} .score.bad .big{color:var(--ko)} .score.mid .big{color:var(--or)}
 .score .txt{flex:1;min-width:240px;font-size:15px;color:var(--creme-dim)}
 .score .txt b{color:var(--creme)}
@@ -122,7 +123,7 @@ button:disabled{opacity:.4;cursor:default}
      background:linear-gradient(160deg,rgba(201,163,90,.09),transparent 62%)}
 .cta .cta-more{margin:22px 0 0;font-size:15px}
 .cta a.cta-link{display:inline;background:none;color:var(--or);padding:0;font-weight:600;text-decoration:underline;text-underline-offset:3px}
-.cta h2{font-family:'Fraunces',serif;font-size:clamp(22px,3vw,30px);font-weight:500;margin-bottom:10px}
+.cta h2{font-family:'Titres FJ','Fraunces',serif;font-size:clamp(22px,3vw,30px);font-weight:500;margin-bottom:10px}
 .cta p{color:var(--creme-dim);max-width:560px;margin-bottom:20px}
 .cta a{display:inline-block;background:var(--or);color:var(--noir);text-decoration:none;
        font-weight:600;font-size:14.5px;padding:12px 24px;border-radius:3px}
